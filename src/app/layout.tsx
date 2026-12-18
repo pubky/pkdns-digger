@@ -28,7 +28,7 @@ export default function RootLayout({
               {children}
               <footer className="fixed bottom-4 left-0 right-0 text-center">
                 <p className="text-sm" style={{ color: "#383838" }}>
-                  Synonym Software Ltd. ©2025
+                  Synonym Software, S.A. de C.V. ©2025
                 </p>
               </footer>
             </div>
